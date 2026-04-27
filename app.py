@@ -10,11 +10,11 @@ def home():
 
 
 MOCK_VENDORS = [
+    {"id": "v4", "name": "Royal Event Decor", "rating": 9.1, "category": "Decorator", "price": 4000, "location": "London"},
+    {"id": "v5", "name": "Fun Beat Entertainment", "rating": 8.8, "category": "Entertainment", "price": 20000, "location": "London"},
     {"id": "v1", "name": "Elite Catering Services", "rating": 9.0, "category": "Caterer", "price": 2000, "location": "New York"},
     {"id": "v2", "name": "Grand Palace Venue", "rating": 9.4, "category": "Venue", "price": 13000, "location": "New York"},
     {"id": "v3", "name": "Flash Moments Photography", "rating": 9.6, "category": "Photographer", "price": 2000, "location": "London"},
-    {"id": "v4", "name": "Royal Event Decor", "rating": 9.1, "category": "Decorator", "price": 4000, "location": "London"},
-    {"id": "v5", "name": "Fun Beat Entertainment", "rating": 8.8, "category": "Entertainment", "price": 20000, "location": "London"},
     {"id": "v6", "name": "Spice Route Caterers", "rating": 8.9, "category": "Caterer", "price": 10000, "location": "Bangalore"},
     {"id": "v7", "name": "Silicon City Convention Hall", "rating": 9.2, "category": "Venue", "price": 22000, "location": "Bangalore"},
     {"id": "v8", "name": "Pixel Craft Studios", "rating": 9.0, "category": "Photographer", "price": 5000, "location": "Bangalore"},
